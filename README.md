@@ -47,7 +47,7 @@ Project ini dibuat untuk memenuhi tugas mata kuliah Pemrograman Web Framework me
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
+git clone https://github.com/Yann9Scnd/Manangement-Perpustakaan-Digital.git
 ```
 
 ### 2. Masuk ke Folder Project
@@ -107,13 +107,12 @@ http://127.0.0.1:8000
 ## 📸 Screenshot Fitur
 
 ### Halaman Daftar Buku
-Tambahkan screenshot di sini
-
+![alt text](image.png)
 ### Form Tambah Buku
-Tambahkan screenshot di sini
+![alt text](image-1.png)
 
 ### Form Edit Buku
-Tambahkan screenshot di sini
+![alt text](image-2.png)
 
 ---
 

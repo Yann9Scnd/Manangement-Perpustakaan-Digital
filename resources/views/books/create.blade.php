@@ -5,8 +5,9 @@
 @section('page-subtitle', 'Tambahkan buku baru ke perpustakaan digital')
 
 @section('content')
-<div class="max-w-2xl">
-    <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-6xl">
+    {{-- Kolom Kiri: Form --}}
+    <div class="lg:col-span-2 bg-white rounded-xl border border-gray-200 overflow-hidden">
         <div class="px-6 py-4 border-b border-gray-100">
             <h3 class="font-semibold text-slate-700 text-sm">Form Data Buku</h3>
         </div>
@@ -159,6 +160,59 @@
                 </button>
             </div>
         </form>
+    </div>
+    
+    {{-- Kolom Kanan: Panduan / Info --}}
+    <div class="lg:col-span-1 space-y-6">
+        {{-- Card Panduan --}}
+        <div class="bg-blue-50/50 rounded-xl border border-blue-100 p-6">
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-blue-900 text-sm">Panduan Pengisian</h3>
+            </div>
+            
+            <ul class="space-y-3 text-sm text-blue-800/80">
+                <li class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Pastikan <b>Judul Buku</b> ditulis dengan ejaan yang benar dan kapitalisasi yang sesuai.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Tahun terbit tidak boleh melebihi tahun saat ini ({{ date('Y') }}).</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Gunakan resolusi cover yang baik (rasio portrait seperti 3:4 atau 2:3) agar tampilan maksimal.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Semua kolom yang memiliki tanda bintang merah (<span class="text-red-500">*</span>) wajib diisi.</span>
+                </li>
+            </ul>
+        </div>
+        
+        {{-- Ilustrasi atau Info Tambahan --}}
+        <div class="bg-orange-50 rounded-xl border border-orange-100 p-6 text-center">
+            <svg class="w-16 h-16 text-orange-200 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+            <h4 class="text-sm font-semibold text-orange-800 mb-1">Perpustakaan Digital</h4>
+            <p class="text-xs text-orange-600/80">
+                Menambah buku baru akan langsung memperbarui katalog utama dan dapat dilihat oleh semua pembaca.
+            </p>
+        </div>
     </div>
 </div>
 
